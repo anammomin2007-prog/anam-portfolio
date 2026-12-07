@@ -2063,7 +2063,7 @@ h2 span {
     }
 
     h2 {
-        font-size: clamp(2.4rem, 10vw, 3.6rem);
+        font-size: clamp(2.2rem, 8vw, 3.2rem);
     }
 
     .about-copy .about-lead {
