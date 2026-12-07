@@ -1,0 +1,728 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#101310">
+  <meta name="description" content="Anam Momin — Computer Science and Business Systems student, developer and problem solver.">
+  <title>Anam Momin — Developer Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+</head>
+
+<body>
+
+<header class="site-header">
+  <a class="brand" href="#home">
+    <span class="brand-mark">A</span>
+    <span>ANAM MOMIN</span>
+  </a>
+
+  <button class="menu-toggle" id="menuToggle"
+          aria-label="Toggle navigation"
+          aria-controls="navigation"
+          aria-expanded="false">
+    <span></span><span></span><span></span>
+  </button>
+
+  <nav class="navigation" id="navigation">
+    <a href="#about">About</a>
+    <a href="#skills">Capabilities</a>
+    <a href="#projects">Projects</a>
+    <a href="#education">Education</a>
+    <a href="#activities">Journey</a>
+    <a href="#contact" class="nav-contact">Let's talk <span>↗</span></a>
+  </nav>
+</header>
+
+<main>
+
+  <!-- HERO -->
+  <section class="hero section" id="home">
+
+    <div class="hero-background-grid"></div>
+
+    <div class="hero-copy reveal">
+      <div class="hero-kicker">
+        <span class="live-dot"></span>
+        <span>COMPUTER SCIENCE AND BUSINESS SYSTEMS STUDENT</span>
+      </div>
+
+      <p class="hero-intro">HELLO, I'M ANAM ASIF MOMIN.</p>
+
+      <h1>
+        I turn<br>
+        ideas into<br>
+        <span class="hero-highlight">working</span>
+        <span class="hero-outline">software.</span>
+      </h1>
+
+      <p class="hero-subtitle">
+        Exploring code, solving problems and building things
+        that make ideas useful.
+      </p>
+
+      <div class="hero-actions">
+        <a class="button button-primary" href="#projects">
+          Explore my work <span>↗</span>
+        </a>
+        <a class="button button-text" href="#about">
+          Get to know me <span>↓</span>
+        </a>
+      </div>
+
+      <div class="hero-bottom-note">
+        <span>BUILDING FROM CURIOSITY</span>
+        <span>·</span>
+        <span>ALWAYS LEARNING</span>
+      </div>
+    </div>
+
+    <div class="hero-visual reveal">
+      <div class="visual-index"></div>
+
+      <div class="hero-art">
+        <div class="art-glow"></div>
+
+        <svg class="hero-sculpture" viewBox="0 0 500 500"
+             xmlns="http://www.w3.org/2000/svg">
+          <defs>
+            <linearGradient id="glassGreen" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0%" stop-color="#effff2" stop-opacity=".85"/>
+              <stop offset="35%" stop-color="#9bd9aa" stop-opacity=".48"/>
+              <stop offset="70%" stop-color="#43845a" stop-opacity=".20"/>
+              <stop offset="100%" stop-color="#d9f9df" stop-opacity=".72"/>
+            </linearGradient>
+
+            <linearGradient id="glassSilver" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0%" stop-color="#ffffff" stop-opacity=".8"/>
+              <stop offset="50%" stop-color="#9bc9a6" stop-opacity=".18"/>
+              <stop offset="100%" stop-color="#d8f5dd" stop-opacity=".7"/>
+            </linearGradient>
+
+            <radialGradient id="innerLight">
+              <stop offset="0%" stop-color="#b9f4c6" stop-opacity=".8"/>
+              <stop offset="100%" stop-color="#3c8052" stop-opacity="0"/>
+            </radialGradient>
+
+            <filter id="sculptureGlow">
+              <feGaussianBlur stdDeviation="13"/>
+            </filter>
+          </defs>
+
+          <circle cx="250" cy="250" r="135"
+                  fill="url(#innerLight)" filter="url(#sculptureGlow)"/>
+
+          <g fill="none" stroke="#b9e8c3" stroke-opacity=".25">
+            <ellipse cx="250" cy="250" rx="195" ry="85"
+                     transform="rotate(-30 250 250)" stroke-width="1.2"/>
+            <ellipse cx="250" cy="250" rx="145" ry="190"
+                     transform="rotate(35 250 250)" stroke-width="1"/>
+          </g>
+
+          <g fill="none" stroke-linecap="round"
+             transform="rotate(-30 250 250)">
+            <ellipse cx="250" cy="250" rx="155" ry="82"
+                     stroke="#8cc99b" stroke-opacity=".25" stroke-width="39"/>
+            <ellipse cx="250" cy="250" rx="155" ry="82"
+                     stroke="url(#glassSilver)" stroke-width="27"/>
+            <ellipse cx="250" cy="250" rx="155" ry="82"
+                     stroke="#effff2" stroke-opacity=".8"
+                     stroke-width="1.5" stroke-dasharray="170 800"/>
+          </g>
+
+          <g fill="none" stroke-linecap="round"
+             transform="rotate(38 250 250)">
+            <ellipse cx="250" cy="250" rx="105" ry="170"
+                     stroke="#7ebd8e" stroke-opacity=".25" stroke-width="40"/>
+            <ellipse cx="250" cy="250" rx="105" ry="170"
+                     stroke="url(#glassGreen)" stroke-width="29"/>
+            <ellipse cx="250" cy="250" rx="105" ry="170"
+                     stroke="#f0fff2" stroke-opacity=".8"
+                     stroke-width="1.5" stroke-dasharray="210 900"/>
+          </g>
+
+          <g fill="none" stroke-linecap="round"
+             transform="rotate(8 250 250)">
+            <ellipse cx="250" cy="250" rx="165" ry="65"
+                     stroke="#4e9664" stroke-opacity=".25" stroke-width="34"/>
+            <ellipse cx="250" cy="250" rx="165" ry="65"
+                     stroke="url(#glassSilver)" stroke-width="23"/>
+            <ellipse cx="250" cy="250" rx="165" ry="65"
+                     stroke="#ffffff" stroke-opacity=".65"
+                     stroke-width="1.5" stroke-dasharray="130 850"/>
+          </g>
+
+          <path d="M250 180 L310 218 L325 278 L280 320 L220 305 L190 250 L215 200 Z"
+                fill="url(#glassGreen)" fill-opacity=".55"
+                stroke="#e5ffea" stroke-opacity=".85" stroke-width="1.5"/>
+
+          <path d="M250 180 L250 250 L310 218 Z"
+                fill="#ffffff" fill-opacity=".20"/>
+          <path d="M250 250 L325 278 L280 320 Z"
+                fill="#34794a" fill-opacity=".25"/>
+          <path d="M250 250 L220 305 L190 250 Z"
+                fill="#eaffed" fill-opacity=".22"/>
+          <path d="M215 200 L250 250 L190 250 Z"
+                fill="#ffffff" fill-opacity=".25"/>
+
+          <path d="M250 180 L250 250 L220 305 M310 218 L250 250 L325 278"
+                fill="none" stroke="#effff2" stroke-opacity=".55"/>
+
+          <g fill="#edfff0">
+            <circle cx="145" cy="165" r="3" opacity=".8"/>
+            <circle cx="370" cy="320" r="3" opacity=".7"/>
+            <circle cx="350" cy="130" r="2" opacity=".7"/>
+          </g>
+        </svg>
+      </div>
+
+      <div class="visual-caption">
+        <span>DESIGN / BUILD / LEARN</span>
+      </div>
+
+      <div class="floating-label label-one">CURIOSITY<br>DRIVEN</div>
+      <div class="floating-label label-two">THINK<br>IN SYSTEMS</div>
+    </div>
+
+    <div class="hero-scroll">
+      <span class="scroll-line"></span>
+      SCROLL TO EXPLORE
+    </div>
+  </section>
+
+
+  <!-- MARQUEE -->
+  <div class="marquee" aria-label="Explore, build, learn, repeat">
+    <div class="marquee-track">
+      <span>EXPLORE</span><i>✳</i>
+      <span>BUILD</span><i>✳</i>
+      <span>EXPERIMENT</span><i>✳</i>
+      <span>LEARN</span><i>✳</i>
+      <span>EXPLORE</span><i>✳</i>
+      <span>BUILD</span><i>✳</i>
+      <span>EXPERIMENT</span><i>✳</i>
+      <span>LEARN</span><i>✳</i>
+    </div>
+  </div>
+
+
+  <!-- ABOUT -->
+  <section class="section about-section" id="about">
+    <div class="about-side reveal">
+      <p class="eyebrow">01 / THE PERSON BEHIND THE CODE</p>
+      <div class="about-big-number">01</div>
+      <p class="side-note">A LITTLE ABOUT<br>MY WORLD.</p>
+    </div>
+
+    <div class="about-main reveal">
+      <h2>
+        Curious by nature.<br>
+        <span>Developer by practice.</span>
+      </h2>
+
+      <div class="about-copy">
+        <p class="about-lead">
+          I'm a third-year B.Tech student in Computer Science and
+          Business Systems at Tatyasaheb Kore Institute of Engineering
+          and Technology (TKIET), Warnanagar.
+        </p>
+
+        <p>
+          I enjoy understanding how software works, solving problems
+          through programming, and turning ideas into practical
+          applications.
+        </p>
+
+        <p>
+          Currently, I'm strengthening my foundation in Java, C++,
+          data structures, databases, and software development while
+          exploring AI and modern technologies.
+        </p>
+
+        <p>
+          I believe in learning by building, experimenting, and
+          improving with every project.
+        </p>
+      </div>
+
+      <div class="about-signature">
+        <span>MY APPROACH</span>
+        <strong>Understand → Build → Improve.</strong>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- SKILLS -->
+  <section class="section skills-section" id="skills">
+    <div class="section-heading skills-heading reveal">
+      <div>
+        <p class="eyebrow">02 / MY CAPABILITIES</p>
+        <h2>A growing<br><span>technical vocabulary.</span></h2>
+      </div>
+      <p class="section-aside">
+        The tools and concepts I use to turn
+        problems into working solutions.
+      </p>
+    </div>
+
+    <div class="capability-layout">
+
+      <div class="capability-main reveal">
+        <div class="capability-main-top">
+          <span>01 — PROGRAMMING LANGUAGES</span>
+          <span>FOUNDATION</span>
+        </div>
+
+        <div class="language-display">
+          <div class="language-item language-java">
+            <span class="language-symbol">J</span>
+            <span>Java</span>
+          </div>
+          <div class="language-item">
+            <span class="language-symbol">C</span>
+            <span>C</span>
+          </div>
+          <div class="language-item">
+            <span class="language-symbol">C++</span>
+            <span>C++</span>
+          </div>
+        </div>
+
+        <div class="capability-foot">
+          <span>OBJECT-ORIENTED PROGRAMMING</span>
+          <span>PROBLEM SOLVING</span>
+        </div>
+      </div>
+
+      <div class="capability-side reveal">
+        <div class="capability-block web-block">
+          <div class="capability-block-heading">
+            <span>02</span>
+            <span>WEB DEVELOPMENT</span>
+            <span>↗</span>
+          </div>
+          <div class="word-cloud">
+            <span>HTML</span>
+            <span>CSS</span>
+          </div>
+        </div>
+
+        <div class="capability-block core-block">
+          <div class="capability-block-heading">
+            <span>03</span>
+            <span>CORE COMPUTER SCIENCE</span>
+            <span>↗</span>
+          </div>
+          <div class="core-words">
+            <span>Data Structures</span>
+            <span>OOP</span>
+            <span>Problem Solving</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="capability-tools reveal">
+        <div class="tools-heading">
+          <span>04 / TOOLS & DATABASES</span>
+          <span class="tools-orbit">✳</span>
+        </div>
+
+        <div class="tools-list">
+          <span>SQL</span>
+          <span>Git</span>
+          <span>GitHub</span>
+          <span>IntelliJ IDEA</span>
+        </div>
+
+        <p>Tools that support my development workflow.</p>
+      </div>
+
+    </div>
+
+    <div class="skills-bottom-note">
+      <span>ALWAYS EXPANDING MY TOOLKIT</span>
+      <span>NO SHORTCUTS. JUST CONSISTENT LEARNING. ↗</span>
+    </div>
+  </section>
+
+
+  <!-- PROJECTS -->
+  <section class="section projects-section" id="projects">
+    <div class="section-heading projects-heading reveal">
+      <div>
+        <p class="eyebrow">03 / SELECTED WORK</p>
+        <h2>Ideas made<br><span>tangible.</span></h2>
+      </div>
+      <p class="section-aside">
+        A selection of projects where concepts
+        meet implementation.
+      </p>
+    </div>
+
+    <article class="project-showcase career-project reveal">
+      <div class="project-visual career-visual">
+        <div class="project-visual-top">
+          <span>PROJECT / 001</span>
+          <span>JAVA APPLICATION</span>
+        </div>
+
+        <div class="career-graphic">
+          <div class="career-window">
+            <div class="window-bar">
+              <span></span><span></span><span></span>
+              <small>CAREERPILOT / DASHBOARD</small>
+            </div>
+            <div class="career-window-body">
+              <div class="mock-sidebar">
+                <b>CP.</b>
+                <i></i><i></i><i></i><i></i>
+              </div>
+              <div class="mock-main">
+                <span class="mock-overline">YOUR NEXT CHAPTER</span>
+                <strong>Build your<br>career path.</strong>
+                <div class="mock-lines"><i></i><i></i><i></i></div>
+                <div class="mock-progress"><span></span></div>
+              </div>
+            </div>
+          </div>
+          <div class="career-orbit">CP.</div>
+        </div>
+
+        <div class="project-visual-bottom">
+          <span>PLANNING / ORGANIZING / GROWING</span>
+          <span>01</span>
+        </div>
+      </div>
+
+      <div class="project-details">
+        <div class="project-label">
+          <span>01 — PERSONAL PROJECT</span>
+          <span class="project-status">V1 COMPLETED</span>
+        </div>
+
+        <h3>Career<span>Pilot.</span></h3>
+
+        <p>
+          A Java-based career planning application designed to help
+          users organize career goals, manage skills, and plan
+          professional development.
+        </p>
+
+        <div class="project-stack">
+          <span>JAVA 21</span>
+          <span>OOP</span>
+          <span>COLLECTIONS</span>
+          <span>FILE HANDLING</span>
+        </div>
+
+        <a class="project-link"
+           href="https://github.com/anammomin2007-prog/CareerPilot"
+           target="_blank" rel="noopener">
+          EXPLORE ON GITHUB <span>↗</span>
+        </a>
+      </div>
+    </article>
+
+
+    <article class="project-showcase crisis-project reveal">
+      <div class="project-visual crisis-visual">
+        <div class="project-visual-top">
+          <span>PROJECT / 002</span>
+          <span>COLLABORATIVE PROJECT</span>
+        </div>
+
+        <div class="crisis-graphic">
+          <div class="crisis-grid"></div>
+          <div class="route-line route-a"></div>
+          <div class="route-line route-b"></div>
+          <div class="route-node node-a">A</div>
+          <div class="route-node node-b">B</div>
+          <div class="route-node node-c">C</div>
+          <div class="route-node node-d">D</div>
+          <div class="route-center">
+            <span>ROUTE</span>
+            <strong>OPTIMIZER</strong>
+          </div>
+          <div class="route-coordinate">NEXORA / SYSTEM 01</div>
+        </div>
+
+        <div class="project-visual-bottom">
+          <span>ANALYZE / OPTIMIZE / RESPOND</span>
+          <span>02</span>
+        </div>
+      </div>
+
+      <div class="project-details">
+        <div class="project-label">
+          <span>02 — TEAM PROJECT</span>
+          <span class="project-status">COMPLETED</span>
+        </div>
+
+        <h3>Algorithmic<br><span>Crisis Simulator.</span></h3>
+
+        <p>
+          A collaborative Java project focused on intelligent
+          emergency response and resource optimization. My contribution
+          involves developing a dynamic route optimizer using graph
+          algorithms, traffic conditions, and road closures.
+        </p>
+
+        <div class="project-stack">
+          <span>JAVA</span>
+          <span>JAVAFX</span>
+          <span>GRAPHS</span>
+          <span>DIJKSTRA'S ALGORITHM</span>
+        </div>
+
+        <a class="project-link"
+           href="https://github.com/anammomin2007-prog/AlgorithmicCrisisSimulator"
+           target="_blank" rel="noopener">
+          EXPLORE ON GITHUB <span>↗</span>
+        </a>
+      </div>
+    </article>
+
+    <div class="projects-endnote">
+      <span>MORE IDEAS IN PROGRESS.</span>
+      <span>THE WORK DOESN'T STOP HERE ↗</span>
+    </div>
+  </section>
+
+
+  <!-- EDUCATION -->
+  <section class="section education-section" id="education">
+    <div class="section-heading reveal">
+      <p class="eyebrow">04 / THE FOUNDATION</p>
+      <h2>Learning is a<br><span>long game.</span></h2>
+    </div>
+
+    <div class="education-layout reveal">
+      <div class="education-main">
+        <span class="education-index">CURRENTLY PURSUING</span>
+        <span class="education-year">B.TECH</span>
+
+        <h3>Computer Science<br>& Business Systems</h3>
+
+        <p>
+          Tatyasaheb Kore Institute of Engineering and Technology
+          (TKIET)
+        </p>
+
+        <span class="education-location">
+          WARANANAGAR, MAHARASHTRA, INDIA
+        </span>
+      </div>
+
+      <div class="education-performance">
+        <div class="performance-heading">
+          <span>ACADEMIC SNAPSHOT</span>
+          <span>01 / 03</span>
+        </div>
+
+        <div class="performance-feature">
+          <span>CURRENT CGPA</span>
+          <strong>7.8</strong>
+          <small>B.TECH</small>
+        </div>
+
+        <div class="performance-row">
+          <div>
+            <span>HSC / 12TH</span>
+            <strong>79.50%</strong>
+          </div>
+          <div class="performance-line"><span style="width:79.5%"></span></div>
+        </div>
+
+        <div class="performance-row">
+          <div>
+            <span>SSC / 10TH</span>
+            <strong>86.60%</strong>
+          </div>
+          <div class="performance-line"><span style="width:86.6%"></span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ACTIVITIES -->
+  <section class="section activities-section" id="activities">
+    <div class="section-heading activities-heading reveal">
+      <div>
+        <p class="eyebrow">05 / BEYOND THE CLASSROOM</p>
+        <h2>Experiences that<br><span>move me forward.</span></h2>
+      </div>
+      <div class="activity-count">
+        <strong>04</strong>
+        <span>EXPERIENCES<br>& MILESTONES</span>
+      </div>
+    </div>
+
+    <div class="activity-timeline">
+
+      <article class="timeline-entry featured-entry reveal">
+        <div class="timeline-marker"><span>01</span></div>
+        <div class="timeline-content">
+          <div class="timeline-meta">
+            <span class="timeline-type">CLOUD & ARTIFICIAL INTELLIGENCE</span>
+            <span class="timeline-date">LEARNING PROGRAM</span>
+          </div>
+
+          <h3>Google Cloud Learn With Communities</h3>
+
+          <p class="timeline-organizer">
+            GDG on Campus TKIET · Google Cloud
+          </p>
+
+          <p class="timeline-description">
+            Explored cloud computing and AI through structured learning
+            paths and hands-on challenge labs. Gained practical exposure
+            to Google Cloud services, APIs, Kubernetes, and Generative AI
+            using Google Gemini.
+          </p>
+
+          <div class="timeline-result">
+            <span>↗</span>
+            <p>
+              Completed multiple challenge labs, achieving
+              <strong>100/100 scores in several labs.</strong>
+            </p>
+          </div>
+
+          <div class="timeline-tech">
+            <span>GCP</span><span>Gemini</span><span>Kubernetes</span>
+            <span>Cloud Run</span><span>IAM</span><span>APIs</span>
+          </div>
+        </div>
+      </article>
+
+      <article class="timeline-entry reveal">
+        <div class="timeline-marker"><span>02</span></div>
+        <div class="timeline-content">
+          <div class="timeline-meta">
+            <span class="timeline-type">HACKATHON</span>
+            <span class="timeline-date">22 MAY 2026</span>
+          </div>
+
+          <h3>TKIET HackFest 2026</h3>
+
+          <p class="timeline-organizer">
+            Logicode Coding Club · ACES · CSI Student Branch
+          </p>
+
+          <p class="timeline-description">
+            Participated in a 6-hour hackathon at TKIET, Warananagar,
+            gaining experience in collaborative problem-solving and
+            practical software development.
+          </p>
+
+          <div class="timeline-tech">
+            <span>Problem-Solving</span><span>Teamwork</span>
+            <span>Hackathon</span>
+          </div>
+        </div>
+      </article>
+
+      <article class="timeline-entry reveal">
+        <div class="timeline-marker"><span>03</span></div>
+        <div class="timeline-content">
+          <div class="timeline-meta">
+            <span class="timeline-type">PROJECT-BASED LEARNING</span>
+            <span class="timeline-date">22 NOV 2025</span>
+          </div>
+
+          <h3>Warana Project Based Learning</h3>
+
+          <p class="timeline-organizer">
+            TKIET Warananagar · Sponsored by CASTCO Pvt. Ltd.
+          </p>
+
+          <p class="timeline-description">
+            Participated in the Warana PBL initiative with
+            <strong>Village Market Digital Board</strong>, a project
+            presented as part of the project-based learning program.
+          </p>
+
+          <div class="timeline-tech">
+            <span>Project Development</span><span>Practical Learning</span>
+          </div>
+        </div>
+      </article>
+
+      <article class="timeline-entry reveal">
+        <div class="timeline-marker"><span>04</span></div>
+        <div class="timeline-content">
+          <div class="timeline-meta">
+            <span class="timeline-type">CODING COMPETITION</span>
+            <span class="timeline-date">13 FEB 2025</span>
+          </div>
+
+          <h3>Code Mantra 2K25</h3>
+
+          <p class="timeline-organizer">
+            Department of First Year B.Tech · TKIET
+          </p>
+
+          <p class="timeline-description">
+            Participated in an inter-college coding competition
+            organized at TKIET, Warananagar, experiencing a
+            competitive programming environment.
+          </p>
+
+          <div class="timeline-tech">
+            <span>Coding</span><span>Logical Thinking</span>
+            <span>Problem-Solving</span>
+          </div>
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+
+  <!-- CONTACT -->
+  <section class="section contact-section" id="contact">
+    <div class="contact-topline reveal">
+      <span>06 / THE NEXT CONNECTION</span>
+      <span>OPEN TO LEARNING & OPPORTUNITIES</span>
+    </div>
+
+    <div class="contact-main reveal">
+      <p class="eyebrow">HAVE SOMETHING IN MIND?</p>
+      <h2>Let's make<br><span>something matter.</span></h2>
+      <p class="contact-copy">
+        Have an idea, a project, or an opportunity to discuss?
+        I'd be glad to connect.
+      </p>
+
+      <div class="contact-links">
+        <a class="contact-link"
+           href="https://github.com/anammomin2007-prog"
+           target="_blank" rel="noopener">
+          <span>GITHUB</span><span>↗</span>
+        </a>
+
+        <a class="contact-link"
+           href="https://www.linkedin.com/in/anam-momin-065b7034a/"
+           target="_blank" rel="noopener">
+          <span>LINKEDIN</span><span>↗</span>
+        </a>
+      </div>
+    </div>
+
+    <div class="contact-watermark">AM.</div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <span>© <span id="year"></span> ANAM MOMIN</span>
+  <span>DESIGNED & BUILT WITH CURIOSITY.</span>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
